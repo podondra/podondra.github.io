@@ -5,3 +5,4 @@
 layout: home
 ---
 I do artificial intelligence, machine learning, data science and philosophy.
+My vision is to tackle the climate crisis through decarbonisation while being socially responsible.
