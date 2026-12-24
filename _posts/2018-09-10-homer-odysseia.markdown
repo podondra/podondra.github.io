@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Homér: Odysseia"
+lang: cs
 ---
 ## Zpěv devatenáctý
 

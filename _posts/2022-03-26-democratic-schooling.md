@@ -46,7 +46,7 @@ According to Arendt:
 “[c]hildren cannot throw off educational authority,”[^arendt194] because the absence of authority of adults causes tyranny of the majority.
 Moreover, Arendt stands again children learning through play because “he is debarred from the world of grown-ups and artificially kept in his own”[^arendt189] (Arendt, ch. Krize vzdělání).
 However, observation in democratic schools provides evidence against Arendt’s arguments. (Gray and Chanoff; Gray, ‘The Natural Environment for Children’s Self-Education’)
-Therefore, there probably are some mechanisms again the problems (e.g., free age mixing and informal authority of adults).
+Therefore, there probably are some mechanisms against the problems (e.g., free age mixing and informal authority of adults).
 
 ## Conclusion
 
@@ -74,5 +74,5 @@ Pelcová, Naděžda. *Filozofická a Pedagogická Antropologie*. Karolinum, 2000
 ## Notes
 
 [^arendt186]: “dětský svět, společenství vytvořené dětmi, které jsou autonomní, a kterým se tudíž musí pokud možno ponechat rozhodování o sobě samých.“ (Arendt 186)
-[^arendt194]: „[d]ěti nemohou odvrhnout výchovnout autoritu,“ (Arendt 194)
+[^arendt194]: „[d]ěti nemohou odvrhnout výchovnou autoritu,“ (Arendt 194)
 [^arendt189]: „dítě se vylučuje ze světa dospělých a udržuje se uměle ve svém vlastním světě“ (Arendt 189)
