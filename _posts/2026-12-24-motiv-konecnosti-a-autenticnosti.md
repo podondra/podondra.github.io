@@ -7,7 +7,7 @@ Bakalářská práce, Fakulta humanitních studií Univerzity Karlovy, Praha 202
 
 Vedoucí práce: Mgr. Jaroslav Novotný, Ph.D.
 
-**[Celá práce v PDF]({{ "/files/podsztavek-bakalarska-prace.pdf" | relative_url }})** (37 stran)
+**[Celá práce v PDF]({{ "/files/podsztavek-bakalarska-prace.pdf" | relative_url }})** (37 stran), [záznam v repozitáři Univerzity Karlovy](https://hdl.handle.net/20.500.11956/212063)
 
 ## Obsah práce
 
