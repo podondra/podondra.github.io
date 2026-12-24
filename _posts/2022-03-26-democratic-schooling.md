@@ -44,7 +44,7 @@ It helps through a proper environment, does not force, and it respects the indiv
 Arendt criticises creating a school as “a child’s world and a society formed among children that are autonomous and must insofar as possible be left to them to govern.”[^arendt186]
 According to Arendt:
 “[c]hildren cannot throw off educational authority,”[^arendt194] because the absence of authority of adults causes tyranny of the majority.
-Moreover, Arendt stands again children learning through play because “he is debarred from the world of grown-ups and artificially kept in his own”[^arendt189] (Arendt, ch. Krize vzdělání).
+Moreover, Arendt stands against children learning through play because “he is debarred from the world of grown-ups and artificially kept in his own”[^arendt189] (Arendt, ch. Krize vzdělání).
 However, observation in democratic schools provides evidence against Arendt’s arguments. (Gray and Chanoff; Gray, ‘The Natural Environment for Children’s Self-Education’)
 Therefore, there probably are some mechanisms against the problems (e.g., free age mixing and informal authority of adults).
 
